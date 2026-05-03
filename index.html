@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CUBE84 — Certified Agentforce Partner</title>
+  <meta name="description" content="CUBE84 is a Salesforce Crest Partner specializing in Agentforce implementation for Higher Education and Nonprofit. 400+ clients. 350+ certifications. 4.9/5 on AppExchange.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- READING PROGRESS -->
+  <div id="progress-bar" role="progressbar" aria-hidden="true"></div>
+
+  <!-- =====================================================
+       NAVIGATION
+       ===================================================== -->
+  <nav id="nav" class="nav" role="navigation" aria-label="Main navigation">
+    <div class="container nav__inner">
+
+      <!-- Logo: white on dark hero, black when scrolled -->
+      <a href="#" class="nav__logo" aria-label="CUBE84 — Back to top">
+        <span class="logo-white" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 539.7 252.58" height="36" role="img" aria-label="CUBE84 logo">
+            <defs><style>.lw{fill:#fff}</style></defs>
+            <path class="lw" d="M191.95,120.24v-1.03c0-3.37-2.73-6.11-6.11-6.11h-14.55c-3.37,0-6.11,2.73-6.11,6.11v14.67c0,3.37,2.73,6.1,6.11,6.1h14.55c3.37,0,6.11-2.73,6.11-6.1v-1.19h14.3v5.92c0,7.21-5.85,13.06-13.06,13.06h-30.23c-7.21,0-13.06-5.85-13.06-13.06v-23.97c0-7.21,5.84-13.06,13.06-13.06h30.23c7.21,0,13.06,5.84,13.06,13.06v5.6h-14.3Z"/>
+            <path class="lw" d="M253.46,101.82v32.15c0,3.99-3.24,5.83-7.23,5.83h-12.26c-3.99,0-7.23-1.84-7.23-5.83v-32.15h-15.14v37.72c0,6.71,5.44,12.15,12.15,12.15h32.59c6.71,0,12.15-5.44,12.15-12.15v-37.72h-15.03Z"/>
+            <path class="lw" d="M326.32,126.71c2.4-1.75,4.24-5.11,4.24-11.57,0-10.41-5.78-13.44-12.92-13.44h-43.95v50.03h44.64c7.25,0,13.12-2.97,13.12-13.17,0-7.03-2.3-10.31-5.13-11.85Zm-14.56,13h-22.99v-7.29h22.99c2.01,0,3.64,1.63,3.64,3.64s-1.63,3.64-3.64,3.64Zm0-19.31h-22.99v-7.29h22.99c2.01,0,3.64,1.63,3.64,3.64s-1.63,3.64-3.64,3.64Z"/>
+            <path class="lw" d="M356.18,140.12c-3.19,0-5.78-2.59-5.78-5.78v-2.26h40.58v-11.47h-40.58v-2.26c0-3.19,2.59-5.78,5.78-5.78h36.34v-10.9h-44.64c-7.24,0-13.11,5.87-13.11,13.11v23.98c0,7.24,5.87,13.11,13.11,13.11h44.64v-11.77h-36.34Z"/>
+            <path class="lw" d="M453.12,114.33c0-6.96-5.65-12.61-12.61-12.61h-31.99c-6.96,0-12.61,5.65-12.61,12.61v3.21c0,3.69,1.58,7.01,4.11,9.31-2.52,2.3-4.11,5.62-4.11,9.31v3.21c0,6.96,5.65,12.61,12.61,12.61h31.99c6.96,0,12.61-5.65,12.61-12.61v-3.21c0-3.69-1.58-7.01-4.11-9.31,2.52-2.31,4.11-5.62,4.11-9.31v-3.21Zm-15.42,22.87c0,1.46-1.19,2.65-2.65,2.65h-21.17c-1.46,0-2.65-1.19-2.65-2.65v-2.13c0-1.46,1.19-2.65,2.65-2.65h21.17c1.46,0,2.65,1.19,2.65,2.65v2.13Zm0-19.18c0,1.46-1.19,2.65-2.65,2.65h-21.17c-1.46,0-2.65-1.19-2.65-2.65v-2.13c0-1.46,1.19-2.65,2.65-2.65h21.17c1.46,0,2.65,1.19,2.65,2.65v2.13Z"/>
+            <polygon class="lw" points="498.56 101.76 498.56 120.54 472.22 120.54 472.22 101.76 456.91 101.76 456.91 132.47 498.67 132.47 498.67 151.87 513.86 151.87 513.86 101.76 498.56 101.76"/>
+            <polygon class="lw" points="79.02 166.8 130.34 135.29 130.37 126.38 79.06 157.89 79.09 148.23 130.26 116.97 130.3 108.06 79.12 139.33 79.15 130.12 130.42 98.8 78.49 68.51 70.99 73.06 78.59 77.5 114.85 98.71 106.9 103.54 78.69 87.03 63.04 77.87 55.54 82.42 78.79 96.02 99.39 108.08 91.26 113.01 78.89 105.78 47.4 87.36 39.89 91.9 78.99 114.78 83.75 117.57 79.05 120.42 76.2 122.14 76 122.27 32.14 96.6 24.63 101.15 24.63 101.16 24.63 101.16 24.37 153 31.94 157.43 32.22 105.81 40.24 110.51 39.96 162.13 47.54 166.56 47.82 114.94 56.02 119.74 55.75 171.36 63.32 175.79 63.6 124.18 71.29 128.67 71.11 180.34 71.15 180.36 71.14 180.37 73.66 181.84 79.12 185.06 130.34 153.69 130.37 144.78 78.99 176.23 79.02 166.8"/>
+          </svg>
+        </span>
+        <span class="logo-dark" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 539.7 252.58" height="36" role="img" aria-label="CUBE84 logo">
+            <path d="M191.95,120.24v-1.03c0-3.37-2.73-6.11-6.11-6.11h-14.55c-3.37,0-6.11,2.73-6.11,6.11v14.67c0,3.37,2.73,6.1,6.11,6.1h14.55c3.37,0,6.11-2.73,6.11-6.1v-1.19h14.3v5.92c0,7.21-5.85,13.06-13.06,13.06h-30.23c-7.21,0-13.06-5.85-13.06-13.06v-23.97c0-7.21,5.84-13.06,13.06-13.06h30.23c7.21,0,13.06,5.84,13.06,13.06v5.6h-14.3Z"/>
+            <path d="M253.46,101.82v32.15c0,3.99-3.24,5.83-7.23,5.83h-12.26c-3.99,0-7.23-1.84-7.23-5.83v-32.15h-15.14v37.72c0,6.71,5.44,12.15,12.15,12.15h32.59c6.71,0,12.15-5.44,12.15-12.15v-37.72h-15.03Z"/>
+            <path d="M326.32,126.71c2.4-1.75,4.24-5.11,4.24-11.57,0-10.41-5.78-13.44-12.92-13.44h-43.95v50.03h44.64c7.25,0,13.12-2.97,13.12-13.17,0-7.03-2.3-10.31-5.13-11.85Zm-14.56,13h-22.99v-7.29h22.99c2.01,0,3.64,1.63,3.64,3.64s-1.63,3.64-3.64,3.64Zm0-19.31h-22.99v-7.29h22.99c2.01,0,3.64,1.63,3.64,3.64s-1.63,3.64-3.64,3.64Z"/>
+            <path d="M356.18,140.12c-3.19,0-5.78-2.59-5.78-5.78v-2.26h40.58v-11.47h-40.58v-2.26c0-3.19,2.59-5.78,5.78-5.78h36.34v-10.9h-44.64c-7.24,0-13.11,5.87-13.11,13.11v23.98c0,7.24,5.87,13.11,13.11,13.11h44.64v-11.77h-36.34Z"/>
+            <path d="M453.12,114.33c0-6.96-5.65-12.61-12.61-12.61h-31.99c-6.96,0-12.61,5.65-12.61,12.61v3.21c0,3.69,1.58,7.01,4.11,9.31-2.52,2.3-4.11,5.62-4.11,9.31v3.21c0,6.96,5.65,12.61,12.61,12.61h31.99c6.96,0,12.61-5.65,12.61-12.61v-3.21c0-3.69-1.58-7.01-4.11-9.31,2.52-2.31,4.11-5.62,4.11-9.31v-3.21Zm-15.42,22.87c0,1.46-1.19,2.65-2.65,2.65h-21.17c-1.46,0-2.65-1.19-2.65-2.65v-2.13c0-1.46,1.19-2.65,2.65-2.65h21.17c1.46,0,2.65,1.19,2.65,2.65v2.13Zm0-19.18c0,1.46-1.19,2.65-2.65,2.65h-21.17c-1.46,0-2.65-1.19-2.65-2.65v-2.13c0-1.46,1.19-2.65,2.65-2.65h21.17c1.46,0,2.65,1.19,2.65,2.65v2.13Z"/>
+            <polygon points="498.56 101.76 498.56 120.54 472.22 120.54 472.22 101.76 456.91 101.76 456.91 132.47 498.67 132.47 498.67 151.87 513.86 151.87 513.86 101.76 498.56 101.76"/>
+            <polygon points="79.02 166.8 130.34 135.29 130.37 126.38 79.06 157.89 79.09 148.23 130.26 116.97 130.3 108.06 79.12 139.33 79.15 130.12 130.42 98.8 78.49 68.51 70.99 73.06 78.59 77.5 114.85 98.71 106.9 103.54 78.69 87.03 63.04 77.87 55.54 82.42 78.79 96.02 99.39 108.08 91.26 113.01 78.89 105.78 47.4 87.36 39.89 91.9 78.99 114.78 83.75 117.57 79.05 120.42 76.2 122.14 76 122.27 32.14 96.6 24.63 101.15 24.63 101.16 24.63 101.16 24.37 153 31.94 157.43 32.22 105.81 40.24 110.51 39.96 162.13 47.54 166.56 47.82 114.94 56.02 119.74 55.75 171.36 63.32 175.79 63.6 124.18 71.29 128.67 71.11 180.34 71.15 180.36 71.14 180.37 73.66 181.84 79.12 185.06 130.34 153.69 130.37 144.78 78.99 176.23 79.02 166.8"/>
+          </svg>
+        </span>
+      </a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav__links" id="nav-links" role="menubar">
+        <a href="#about"        class="nav__link" role="menuitem">About</a>
+        <a href="#services"     class="nav__link" role="menuitem">Services</a>
+        <a href="#process"      class="nav__link" role="menuitem">How We Work</a>
+        <a href="#testimonials" class="nav__link" role="menuitem">Clients</a>
+        <a href="#contact"      class="btn btn--yellow btn--sm">Book a Call</a>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- =====================================================
+       HERO
+       ===================================================== -->
+  <section id="hero" class="hero" aria-labelledby="hero-headline">
+
+    <div class="hero__dots" aria-hidden="true"></div>
+
+    <div class="hero__glow" aria-hidden="true"></div>
+
+    <!-- Faint background cube -->
+    <div class="hero__cube" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594.22 447.01">
+        <polygon fill="white" points="288.77 353.03 456.36 250.1 456.46 221.01 288.87 323.94 288.98 292.39 456.11 190.28 456.21 161.18 289.08 263.31 289.19 233.25 456.62 130.93 287.03 32.01 262.52 46.88 287.35 61.4 405.77 130.66 379.82 146.41 287.69 92.51 236.57 62.61 212.06 77.46 288 121.88 355.29 161.25 328.73 177.36 288.34 153.73 185.47 93.57 160.96 108.43 288.65 183.13 304.21 192.23 288.84 201.54 279.55 207.18 278.88 207.59 135.64 123.78 111.14 138.63 111.13 138.65 111.14 138.66 110.28 307.97 135.01 322.44 135.92 153.86 162.11 169.18 161.2 337.76 185.93 352.24 186.85 183.65 213.65 199.34 212.75 367.92 237.48 382.4 238.4 213.82 263.5 228.51 262.92 397.26 263.04 397.32 263.03 397.35 271.24 402.15 289.07 412.66 456.36 310.2 456.46 281.11 288.67 383.82 288.77 353.03"/>
+      </svg>
+    </div>
+
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <div class="hero__badge fade-up">Salesforce Crest Partner &nbsp;·&nbsp; Agentforce Certified</div>
+
+        <h1 class="hero__headline fade-up" id="hero-headline">
+          Most Salesforce implementations work&nbsp;fine — until someone decides to layer&nbsp;<span class="hl">Agentforce</span> on top&nbsp;of&nbsp;them.
+        </h1>
+
+        <p class="hero__sub fade-up">
+          That's when the cracks show. Incomplete data. Unmapped processes. Agents that fire on the wrong records because nobody audited what was underneath them.
+        </p>
+
+        <p class="hero__sub fade-up">
+          CUBE84 has seen this enough times to know: Agentforce readiness starts long before the first agent goes live. We built our practice around getting that foundation right.
+        </p>
+
+        <div class="hero__ctas fade-up">
+          <a href="#contact" class="btn btn--yellow">Book a Free Agentforce Discovery Call</a>
+          <a href="#contact" class="btn btn--ghost">Check Your Agentforce Readiness</a>
+        </div>
+
+        <div class="hero__trust fade-up">
+          <span>400+ Clients</span>
+          <span class="dot">·</span>
+          <span>350+ Certifications</span>
+          <span class="dot">·</span>
+          <span>4.9/5 AppExchange</span>
+          <span class="dot">·</span>
+          <span>Fixed SOW Before We Start</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       PARTNER STRIP
+       ===================================================== -->
+  <div class="partner-strip">
+    <div class="container">
+      <div class="partner-strip__inner">
+        <p class="partner-strip__label">Trusted by 400+ organizations across Higher Education, Nonprofit, and B2B</p>
+        <div class="partner-strip__logos">
+          <span class="partner-name">Volta Charging</span>
+          <span class="partner-name">Hawaiian Airlines</span>
+          <span class="partner-name">GreenPath Financial</span>
+          <span class="partner-badge-pill">AppExchange &nbsp;<strong>4.9 / 5</strong></span>
+          <span class="partner-badge-pill">Salesforce <strong>Crest Partner</strong></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- =====================================================
+       PROBLEM BLOCK
+       ===================================================== -->
+  <section id="problem" class="section section--smoke" aria-labelledby="problem-headline">
+    <div class="container">
+      <div class="problem__header">
+        <span class="section__eyebrow">Why Agentforce Deployments Fail</span>
+        <h2 class="section__headline" id="problem-headline">The cracks are almost always the same.</h2>
+        <p class="section__sub">Most organizations find out too late. By then, the partner is gone and the go-live is six months behind.</p>
+      </div>
+
+      <div class="problem__grid">
+
+        <div class="problem-card fade-up">
+          <div class="problem-card__num">01</div>
+          <h3 class="problem-card__title">The data isn't ready.</h3>
+          <p class="problem-card__body">Agents rely on complete, accurate Salesforce records. Most organizations don't know how many gaps they have until the agent fires on an empty field — and produces a result nobody can explain.</p>
+        </div>
+
+        <div class="problem-card fade-up">
+          <div class="problem-card__num">02</div>
+          <h3 class="problem-card__title">The processes aren't documented.</h3>
+          <p class="problem-card__body">Agentforce automates what's already mapped. If your reps are doing it differently every time, the agent will pick one version — and it won't be the right one.</p>
+        </div>
+
+        <div class="problem-card fade-up">
+          <div class="problem-card__num">03</div>
+          <h3 class="problem-card__title">The Salesforce configuration wasn't built for automation.</h3>
+          <p class="problem-card__body">Workarounds and legacy customizations that a human can navigate will break an agent. Nobody flagged them because nobody was looking for them.</p>
+        </div>
+
+        <div class="problem-card fade-up">
+          <div class="problem-card__num">04</div>
+          <h3 class="problem-card__title">The partner launched the agent without fixing any of this first.</h3>
+          <p class="problem-card__body">The demo looked fine. The go-live didn't. This is the most common version of the story. It's also completely preventable with the right assessment upfront.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       ABOUT
+       ===================================================== -->
+  <section id="about" class="section" aria-labelledby="about-headline">
+    <div class="container">
+      <div class="about__inner">
+        <div class="about__text fade-up">
+          <div class="about__eyebrow">Why CUBE84</div>
+          <h2 class="about__headline" id="about-headline">We built an Agentforce practice before everyone else did.</h2>
+          <p>Most Salesforce partners are announcing Agentforce readiness right now. We're not announcing it — we've been doing it.</p>
+          <p>CUBE84 started building agents when Agentforce was still in early access. Not to stay ahead of a trend. Because the clients who came to us were already asking: <em>Can Salesforce actually do this? What does it actually take?</em></p>
+          <p>The honest answer is: it depends on your data. It depends on your processes. It depends on whether your Salesforce environment is set up in a way that an agent can trust.</p>
+          <p>We've spent the last decade building Salesforce the right way for 400+ organizations — Higher Education institutions, nonprofits, B2B companies. When Agentforce arrived, we already knew what the foundation had to look like.</p>
+          <p>That's why clients come to us when they want Agentforce done right — not just launched.</p>
+        </div>
+
+        <div class="about__stats fade-up">
+          <div class="about-stat">
+            <div class="about-stat__num" data-target="400" data-suffix="+">0</div>
+            <div class="about-stat__label">Clients across Higher Ed, Nonprofit, and B2B</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat__num" data-target="350" data-suffix="+">0</div>
+            <div class="about-stat__label">Salesforce and Agentforce certifications</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat__num" data-target="4.9" data-suffix="/5" data-decimal="1">0</div>
+            <div class="about-stat__label">Rating on Salesforce AppExchange</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat__num" data-target="10" data-suffix="+">0</div>
+            <div class="about-stat__label">Years building Salesforce implementations</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       SERVICES
+       ===================================================== -->
+  <section id="services" class="section section--smoke" aria-labelledby="services-headline">
+    <div class="container">
+      <div class="services__header">
+        <span class="section__eyebrow">What We Build With You</span>
+        <h2 class="section__headline" id="services-headline">Every engagement starts with an honest assessment of where you are.</h2>
+        <p class="section__sub">We scope everything before we start. You know the cost, the timeline, and who's building it — before we write a line of it.</p>
+      </div>
+
+      <div class="services__grid">
+
+        <div class="service-item fade-up">
+          <div class="service-item__num">01</div>
+          <h3 class="service-item__title">Agentforce Readiness Assessment</h3>
+          <p class="service-item__body">Before we scope any agent build, we review your Salesforce data health, process completeness, and configuration. Most Agentforce deployments that fail don't fail because of the agent — they fail because of what was underneath it. We find that before it costs you a go-live.</p>
+        </div>
+
+        <div class="service-item fade-up">
+          <div class="service-item__num">02</div>
+          <h3 class="service-item__title">Agentforce Implementation</h3>
+          <p class="service-item__body">We scope, build, and deploy Agentforce in structured two-week sprints with defined deliverables at every stage. Fixed SOW before we start. The same certified team that scopes your project builds it — no subcontractors, no handoffs mid-project.</p>
+        </div>
+
+        <div class="service-item fade-up">
+          <div class="service-item__num">03</div>
+          <h3 class="service-item__title">Agentforce for Sales</h3>
+          <p class="service-item__body">Sales development agents that work your pipeline without burning out your reps. We build SDR agents, pipeline automation, and follow-up sequences that operate inside Salesforce — not bolted on top of it.</p>
+        </div>
+
+        <div class="service-item fade-up">
+          <div class="service-item__num">04</div>
+          <h3 class="service-item__title">Agentforce for Higher Education</h3>
+          <p class="service-item__body">Enrollment follow-up. Advancement outreach. Student success nudges. We build Agentforce implementations that understand the Higher Ed data model — so your agents are working the right records at the right time, not the available ones.</p>
+        </div>
+
+        <div class="service-item fade-up">
+          <div class="service-item__num">05</div>
+          <h3 class="service-item__title">Agentforce for Nonprofits</h3>
+          <p class="service-item__body">Donor engagement. Program participant outreach. Grant pipeline management. We build agents that understand NPSP and Nonprofit Cloud — and the compliance context that comes with operating in the sector.</p>
+        </div>
+
+        <div class="service-item fade-up">
+          <div class="service-item__num">06</div>
+          <h3 class="service-item__title">Salesforce Implementation</h3>
+          <p class="service-item__body">Agentforce is only as good as the Salesforce underneath it. If you're starting fresh or inherited a broken implementation from a previous partner, we build the right foundation first — before any agent is scoped.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       PROCESS — HOW WE WORK
+       ===================================================== -->
+  <section id="process" class="section section--azure" aria-labelledby="process-headline">
+    <div class="container">
+      <div class="process__header">
+        <span class="section__eyebrow">How We Work</span>
+        <h2 class="section__headline" id="process-headline">Four steps. Fixed scope. No surprises.</h2>
+        <p class="section__sub">Every CUBE84 engagement follows the same structured process — from the first conversation to final handover.</p>
+      </div>
+
+      <div class="process__grid">
+
+        <div class="process-step fade-up">
+          <div class="process-step__num">01</div>
+          <h3 class="process-step__title">Readiness Assessment</h3>
+          <p class="process-step__body">We review your Salesforce data health, process documentation, and configuration — including any customizations that could conflict with agent behavior. You get an honest readiness picture before any implementation scope is set.</p>
+        </div>
+
+        <div class="process-step fade-up">
+          <div class="process-step__num">02</div>
+          <h3 class="process-step__title">Scoped Proposal & SOW</h3>
+          <p class="process-step__body">You receive an itemized proposal with defined scope, timeline, and cost. We issue a formal Statement of Work before any work begins. You know exactly what you're getting — and what it costs — before a single agent is built.</p>
+        </div>
+
+        <div class="process-step fade-up">
+          <div class="process-step__num">03</div>
+          <h3 class="process-step__title">Implementation in Two-Week Sprints</h3>
+          <p class="process-step__body">We build, configure, and test in structured two-week cycles with defined deliverables at every stage. We demo progress regularly and keep you in every decision that affects your data and agent behavior. No long silences.</p>
+        </div>
+
+        <div class="process-step fade-up">
+          <div class="process-step__num">04</div>
+          <h3 class="process-step__title">Handover & Enablement</h3>
+          <p class="process-step__body">Before we close, we walk your team through everything we built — how the agents work, how to monitor them, and what to do when something needs attention. Documentation, role-based walkthroughs, live Q&amp;A. Your team operates the platform.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       PROOF / STATS
+       ===================================================== -->
+  <section id="proof" class="proof" aria-label="Key metrics">
+    <div class="proof__grid">
+      <div class="proof-stat fade-up">
+        <div class="proof-stat__num" data-target="400" data-suffix="+">400+</div>
+        <div class="proof-stat__label">Clients</div>
+      </div>
+      <div class="proof-stat fade-up">
+        <div class="proof-stat__num" data-target="350" data-suffix="+">350+</div>
+        <div class="proof-stat__label">Certifications</div>
+      </div>
+      <div class="proof-stat fade-up">
+        <div class="proof-stat__num">4.9/5</div>
+        <div class="proof-stat__label">AppExchange Rating</div>
+      </div>
+      <div class="proof-stat fade-up">
+        <div class="proof-stat__num" data-target="10" data-suffix="+">10+</div>
+        <div class="proof-stat__label">Years of Salesforce</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       TESTIMONIALS
+       ===================================================== -->
+  <section id="testimonials" class="section section--smoke" aria-labelledby="testimonials-headline">
+    <div class="container">
+      <div class="testimonials__header">
+        <span class="section__eyebrow">What Clients Say</span>
+        <h2 class="section__headline" id="testimonials-headline">400+ organizations. Same approach every time.</h2>
+      </div>
+
+      <div class="testimonials__grid">
+
+        <div class="testimonial-card fade-up">
+          <p class="testimonial-card__quote">"CUBE84 has built the majority of the custom development in our Salesforce instance across all groups, including Media Sales, Charging Solutions, Network Ops, Service Ops, and Marketing. The team came up to speed on our business quickly and has been consistently responsive and helpful."</p>
+          <div class="testimonial-card__meta">
+            <div class="testimonial-card__name">Jeff Capurro</div>
+            <div class="testimonial-card__role">Sr. Director, Revenue Operations — Volta Charging</div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-up">
+          <p class="testimonial-card__quote">"The team is deeply invested in strengthening the relationship and is consistently proactive in the discovery process — helping us address new challenges as they arise, identify opportunities, and continuously innovate and improve the platform based on user feedback."</p>
+          <div class="testimonial-card__meta">
+            <div class="testimonial-card__name">Matthew Ravaioli</div>
+            <div class="testimonial-card__role">Senior Manager, Sales Operations & Planning — Hawaiian Airlines</div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-up">
+          <p class="testimonial-card__quote">"CUBE84 really plays two roles for our organization. They act both as our Salesforce administrator, doing some of the day-to-day tasks, and they also act as our technology strategy partner to help us with larger Salesforce projects."</p>
+          <div class="testimonial-card__meta">
+            <div class="testimonial-card__name">Nicole Mellor</div>
+            <div class="testimonial-card__role">Director of Partner Experience — GreenPath Financial Wellness</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       VERTICALS
+       ===================================================== -->
+  <section id="verticals" class="section" aria-labelledby="verticals-headline">
+    <div class="container">
+      <div class="verticals__header">
+        <span class="section__eyebrow">Sector Depth</span>
+        <h2 class="section__headline" id="verticals-headline">Built for the industries we know well.</h2>
+        <p class="section__sub">Generic Agentforce implementation doesn't account for your data model, your compliance constraints, or your operational context. Ours does.</p>
+      </div>
+
+      <div class="verticals__grid">
+
+        <div class="vertical-card fade-up">
+          <div class="vertical-card__tag">Higher Education</div>
+          <h3 class="vertical-card__title">Salesforce + Agentforce for Higher Ed</h3>
+          <p class="vertical-card__body">Enrollment management. Alumni advancement. Student success. We've implemented Salesforce for Higher Ed institutions that needed more than a generic CRM — they needed a system that understood their data model, their compliance requirements, and their cycle. Agentforce for Higher Ed means agents that work inside that context, not around it.</p>
+        </div>
+
+        <div class="vertical-card fade-up">
+          <div class="vertical-card__tag">Nonprofit</div>
+          <h3 class="vertical-card__title">Salesforce + Agentforce for Nonprofits</h3>
+          <p class="vertical-card__body">Donor engagement. Program management. Grant pipeline. NPSP and Nonprofit Cloud are core competencies for us — not a secondary offering. When we build Agentforce for a nonprofit, the agents are built on data structures that reflect how the sector actually works — and what compliance requires.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       FAQ
+       ===================================================== -->
+  <section id="faq" class="section section--smoke" aria-labelledby="faq-headline">
+    <div class="container">
+      <div class="faq__header">
+        <span class="section__eyebrow">Frequently Asked</span>
+        <h2 class="section__headline" id="faq-headline">Questions we hear before every engagement.</h2>
+        <p class="section__sub">Honest answers. No pitch.</p>
+      </div>
+
+      <div class="faq__list">
+
+        <details class="faq-item">
+          <summary class="faq-item__q">
+            Is our Salesforce data ready for Agentforce?
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <p class="faq-item__a">Most organizations can't answer this without someone looking. We run a readiness assessment before any implementation is scoped — reviewing data completeness, process documentation, and configuration gaps. You get the honest answer before you've committed to a deployment.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__q">
+            What does Agentforce implementation actually cost?
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <p class="faq-item__a">Every engagement is priced via a fixed SOW — you know the full cost before we start. Readiness assessments are scoped separately from implementation. Deployment cost scales with the number of agent types, data complexity, and integration scope. We provide an itemized proposal, not a range.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__q">
+            How long does it take?
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <p class="faq-item__a">A focused deployment on a well-prepared Salesforce org typically runs 6 to 10 weeks from SOW sign-off to go-live. If data remediation is needed first, we scope that as a separate phase with its own timeline. You know the full schedule before any work begins.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__q">
+            Do we need a separate Agentforce license?
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <p class="faq-item__a">Yes. Agentforce licensing is separate from your core Salesforce subscription. We walk you through what you'll need for your specific use case during the discovery call — before you purchase anything.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__q">
+            We already have Salesforce. Can we still add Agentforce?
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <p class="faq-item__a">Yes — Agentforce runs on your existing Salesforce org. The question is whether your current configuration is ready for it. That's what the readiness assessment answers before you've invested in deployment.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__q">
+            Do you use subcontractors?
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <p class="faq-item__a">No. The same certified team that scopes your project builds it. No bait-and-switch staffing. The person you meet in the discovery call is involved in the delivery.</p>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       CLOSING CTA
+       ===================================================== -->
+  <section class="cta-close" aria-labelledby="cta-headline">
+    <div class="container">
+      <div class="cta-close__content fade-up">
+        <div class="cta-close__eyebrow">Get Started</div>
+        <h2 class="cta-close__headline" id="cta-headline">Not sure if you're ready for Agentforce? That's the right question to ask first.</h2>
+        <p class="cta-close__sub">Most clients start with a 30-minute discovery call. We look at what you have, tell you what we see, and give you an honest read on what Agentforce deployment would actually take for your specific environment.</p>
+        <div class="cta-close__btns">
+          <a href="#contact" class="btn btn--yellow">Book a Free Agentforce Discovery Call</a>
+          <a href="#contact" class="btn btn--ghost">Check Your Agentforce Readiness</a>
+        </div>
+        <p class="cta-close__note">No pitch. No proposal until you want one.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       CONTACT
+       ===================================================== -->
+  <section id="contact" class="section section--smoke" aria-labelledby="contact-headline">
+    <div class="container">
+      <div class="contact__inner">
+
+        <div class="contact__copy fade-up">
+          <div class="contact__copy__eyebrow">Let's Talk</div>
+          <h2 id="contact-headline">Tell us about your Salesforce environment.</h2>
+          <p>Whether you're planning your first Agentforce deployment or trying to figure out why the last one didn't land — we're happy to take a look. We'll come to the first call with context, not a pitch deck.</p>
+          <p class="contact__alt">Or skip the form:</p>
+          <a href="CALENDLY_LINK" class="contact__calendly" target="_blank" rel="noopener">
+            Book directly on Calendly
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+
+        <div class="contact__form fade-up">
+          <div id="form-wrap">
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="f-name">Name</label>
+                  <input id="f-name" type="text" name="name" placeholder="Your full name" required>
+                </div>
+                <div class="form-group">
+                  <label for="f-email">Email</label>
+                  <input id="f-email" type="email" name="email" placeholder="you@organization.com" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="f-org">Organization</label>
+                <input id="f-org" type="text" name="organization" placeholder="Your organization or company">
+              </div>
+              <div class="form-group">
+                <label for="f-msg">What are you evaluating or building?</label>
+                <textarea id="f-msg" name="message" placeholder="Tell us about your Salesforce setup and what you're trying to do with Agentforce..." required></textarea>
+              </div>
+              <button type="submit" class="form-submit">Send Message</button>
+            </form>
+          </div>
+
+          <div class="form-success" id="form-success" role="alert" aria-live="polite">
+            <div class="form-success__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4187FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <h3>Message received.</h3>
+            <p>We'll review your note and be in touch within one business day. If you'd rather book directly, <a href="CALENDLY_LINK" style="color:var(--azure);font-weight:700;" target="_blank" rel="noopener">grab a time on Calendly</a>.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       FOOTER
+       ===================================================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+
+        <a href="#" class="footer__logo" aria-label="CUBE84 — Back to top">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 539.7 252.58" height="30" aria-hidden="true">
+            <defs><style>.fw{fill:#fff}</style></defs>
+            <path class="fw" d="M191.95,120.24v-1.03c0-3.37-2.73-6.11-6.11-6.11h-14.55c-3.37,0-6.11,2.73-6.11,6.11v14.67c0,3.37,2.73,6.1,6.11,6.1h14.55c3.37,0,6.11-2.73,6.11-6.1v-1.19h14.3v5.92c0,7.21-5.85,13.06-13.06,13.06h-30.23c-7.21,0-13.06-5.85-13.06-13.06v-23.97c0-7.21,5.84-13.06,13.06-13.06h30.23c7.21,0,13.06,5.84,13.06,13.06v5.6h-14.3Z"/>
+            <path class="fw" d="M253.46,101.82v32.15c0,3.99-3.24,5.83-7.23,5.83h-12.26c-3.99,0-7.23-1.84-7.23-5.83v-32.15h-15.14v37.72c0,6.71,5.44,12.15,12.15,12.15h32.59c6.71,0,12.15-5.44,12.15-12.15v-37.72h-15.03Z"/>
+            <path class="fw" d="M326.32,126.71c2.4-1.75,4.24-5.11,4.24-11.57,0-10.41-5.78-13.44-12.92-13.44h-43.95v50.03h44.64c7.25,0,13.12-2.97,13.12-13.17,0-7.03-2.3-10.31-5.13-11.85Zm-14.56,13h-22.99v-7.29h22.99c2.01,0,3.64,1.63,3.64,3.64s-1.63,3.64-3.64,3.64Zm0-19.31h-22.99v-7.29h22.99c2.01,0,3.64,1.63,3.64,3.64s-1.63,3.64-3.64,3.64Z"/>
+            <path class="fw" d="M356.18,140.12c-3.19,0-5.78-2.59-5.78-5.78v-2.26h40.58v-11.47h-40.58v-2.26c0-3.19,2.59-5.78,5.78-5.78h36.34v-10.9h-44.64c-7.24,0-13.11,5.87-13.11,13.11v23.98c0,7.24,5.87,13.11,13.11,13.11h44.64v-11.77h-36.34Z"/>
+            <path class="fw" d="M453.12,114.33c0-6.96-5.65-12.61-12.61-12.61h-31.99c-6.96,0-12.61,5.65-12.61,12.61v3.21c0,3.69,1.58,7.01,4.11,9.31-2.52,2.3-4.11,5.62-4.11,9.31v3.21c0,6.96,5.65,12.61,12.61,12.61h31.99c6.96,0,12.61-5.65,12.61-12.61v-3.21c0-3.69-1.58-7.01-4.11-9.31,2.52-2.31,4.11-5.62,4.11-9.31v-3.21Zm-15.42,22.87c0,1.46-1.19,2.65-2.65,2.65h-21.17c-1.46,0-2.65-1.19-2.65-2.65v-2.13c0-1.46,1.19-2.65,2.65-2.65h21.17c1.46,0,2.65,1.19,2.65,2.65v2.13Zm0-19.18c0,1.46-1.19,2.65-2.65,2.65h-21.17c-1.46,0-2.65-1.19-2.65-2.65v-2.13c0-1.46,1.19-2.65,2.65-2.65h21.17c1.46,0,2.65,1.19,2.65,2.65v2.13Z"/>
+            <polygon class="fw" points="498.56 101.76 498.56 120.54 472.22 120.54 472.22 101.76 456.91 101.76 456.91 132.47 498.67 132.47 498.67 151.87 513.86 151.87 513.86 101.76 498.56 101.76"/>
+            <polygon class="fw" points="79.02 166.8 130.34 135.29 130.37 126.38 79.06 157.89 79.09 148.23 130.26 116.97 130.3 108.06 79.12 139.33 79.15 130.12 130.42 98.8 78.49 68.51 70.99 73.06 78.59 77.5 114.85 98.71 106.9 103.54 78.69 87.03 63.04 77.87 55.54 82.42 78.79 96.02 99.39 108.08 91.26 113.01 78.89 105.78 47.4 87.36 39.89 91.9 78.99 114.78 83.75 117.57 79.05 120.42 76.2 122.14 76 122.27 32.14 96.6 24.63 101.15 24.63 101.16 24.63 101.16 24.37 153 31.94 157.43 32.22 105.81 40.24 110.51 39.96 162.13 47.54 166.56 47.82 114.94 56.02 119.74 55.75 171.36 63.32 175.79 63.6 124.18 71.29 128.67 71.11 180.34 71.15 180.36 71.14 180.37 73.66 181.84 79.12 185.06 130.34 153.69 130.37 144.78 78.99 176.23 79.02 166.8"/>
+          </svg>
+        </a>
+
+        <p class="footer__copy">&copy; 2025 CUBE84. All rights reserved.</p>
+
+        <nav class="footer__links" aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+          <a href="CALENDLY_LINK" target="_blank" rel="noopener">Book a Call</a>
+        </nav>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-top" id="back-top" aria-label="Scroll back to top" title="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+
+  <!-- =====================================================
+       JAVASCRIPT
+       ===================================================== -->
+  <script>
+    // ── Progress bar ──────────────────────────────────────────
+    const progressBar = document.getElementById('progress-bar');
+    window.addEventListener('scroll', () => {
+      const scrolled = window.scrollY;
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      progressBar.style.width = ((scrolled / maxScroll) * 100) + '%';
+    }, { passive: true });
+
+
+    // ── Navigation scroll behaviour ───────────────────────────
+    const nav = document.getElementById('nav');
+    const heroEl = document.getElementById('hero');
+
+    const navObserver = new IntersectionObserver(
+      ([entry]) => nav.classList.toggle('scrolled', !entry.isIntersecting),
+      { threshold: 0.1 }
+    );
+    navObserver.observe(heroEl);
+
+
+    // ── Mobile menu toggle ────────────────────────────────────
+    const toggle = document.getElementById('nav-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    toggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      toggle.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', open);
+    });
+
+    // Close menu on link click
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        toggle.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+
+    // ── Scroll-reveal (fade-up) ───────────────────────────────
+    const fadeEls = document.querySelectorAll('.fade-up');
+
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+    );
+
+    // Hero items trigger on load
+    document.querySelectorAll('.hero .fade-up').forEach(el => {
+      el.classList.add('visible');
+    });
+
+    fadeEls.forEach(el => {
+      if (!el.closest('.hero')) revealObserver.observe(el);
+    });
+
+
+    // ── Counter animation ─────────────────────────────────────
+    function animateCounter(el) {
+      const target  = parseFloat(el.dataset.target);
+      const suffix  = el.dataset.suffix  || '';
+      const decimal = parseInt(el.dataset.decimal || '0');
+      const duration = 1600;
+      const start  = performance.now();
+
+      const step = (now) => {
+        const progress = Math.min((now - start) / duration, 1);
+        const ease = 1 - Math.pow(1 - progress, 3); // ease-out-cubic
+        const current = ease * target;
+        el.textContent = current.toFixed(decimal) + suffix;
+        if (progress < 1) requestAnimationFrame(step);
+      };
+
+      requestAnimationFrame(step);
+    }
+
+    const counterObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting && entry.target.dataset.target) {
+            animateCounter(entry.target);
+            counterObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.5 }
+    );
+
+    document.querySelectorAll('[data-target]').forEach(el => counterObserver.observe(el));
+
+
+    // ── Back to top ───────────────────────────────────────────
+    const backTop = document.getElementById('back-top');
+
+    window.addEventListener('scroll', () => {
+      backTop.classList.toggle('visible', window.scrollY > 500);
+    }, { passive: true });
+
+    backTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+
+    // ── Contact form ──────────────────────────────────────────
+    const form = document.getElementById('contact-form');
+    const formWrap = document.getElementById('form-wrap');
+    const formSuccess = document.getElementById('form-success');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const btn = form.querySelector('.form-submit');
+      btn.textContent = 'Sending…';
+      btn.disabled = true;
+
+      // Simulate async submission — replace with your endpoint
+      setTimeout(() => {
+        formWrap.style.display = 'none';
+        formSuccess.style.display = 'block';
+      }, 900);
+    });
+
+
+    // ── Smooth scroll for anchor links ────────────────────────
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', (e) => {
+        const target = document.querySelector(anchor.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const offset = 80;
+          const top = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      });
+    });
+
+  </script>
+
+
+  <!-- =====================================================
+       CHAT WIDGET
+       ===================================================== -->
+  <div id="chat-widget" class="chat-widget" role="complementary" aria-label="CUBE84 AI Assistant">
+
+    <!-- Chat panel (hidden by default) -->
+    <div class="chat-panel" id="chat-panel" role="dialog" aria-modal="false" aria-label="CUBE84 AI Assistant" hidden>
+
+      <!-- Header -->
+      <div class="chat-header">
+        <div class="chat-header__identity">
+          <div class="chat-header__avatar" aria-hidden="true">
+            <!-- CUBE84 logomark (cube icon only), white -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594.22 447.01" fill="white">
+              <polygon points="288.77 353.03 456.36 250.1 456.46 221.01 288.87 323.94 288.98 292.39 456.11 190.28 456.21 161.18 289.08 263.31 289.19 233.25 456.62 130.93 287.03 32.01 262.52 46.88 287.35 61.4 405.77 130.66 379.82 146.41 287.69 92.51 236.57 62.61 212.06 77.46 288 121.88 355.29 161.25 328.73 177.36 288.34 153.73 185.47 93.57 160.96 108.43 288.65 183.13 304.21 192.23 288.84 201.54 279.55 207.18 278.88 207.59 135.64 123.78 111.14 138.63 111.13 138.65 111.14 138.66 110.28 307.97 135.01 322.44 135.92 153.86 162.11 169.18 161.2 337.76 185.93 352.24 186.85 183.65 213.65 199.34 212.75 367.92 237.48 382.4 238.4 213.82 263.5 228.51 262.92 397.26 263.04 397.32 263.03 397.35 271.24 402.15 289.07 412.66 456.36 310.2 456.46 281.11 288.67 383.82 288.77 353.03"/>
+            </svg>
+          </div>
+          <div>
+            <div class="chat-header__name">CUBE84 Assistant</div>
+            <div class="chat-header__sub">Agentforce &nbsp;·&nbsp; Salesforce</div>
+          </div>
+        </div>
+        <button class="chat-close" id="chat-close" aria-label="Close assistant">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <!-- Messages -->
+      <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-label="Conversation">
+        <div class="chat-msg chat-msg--bot">
+          <p>Hi — I'm CUBE84's Agentforce assistant. Ask me about our services, how we work, or whether your Salesforce org might be ready for Agentforce.</p>
+        </div>
+      </div>
+
+      <!-- Typing indicator -->
+      <div class="chat-typing" id="chat-typing" hidden aria-label="Waiting for response">
+        <span></span><span></span><span></span>
+      </div>
+
+      <!-- Input row -->
+      <div class="chat-input-row">
+        <input
+          type="text"
+          id="chat-input"
+          class="chat-input"
+          placeholder="Ask about Agentforce..."
+          autocomplete="off"
+          aria-label="Type your message"
+          maxlength="500"
+        >
+        <button class="chat-send" id="chat-send" aria-label="Send message" disabled>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Toggle button -->
+    <button class="chat-toggle" id="chat-toggle" aria-label="Open CUBE84 AI assistant" aria-expanded="false" aria-controls="chat-panel">
+      <span class="chat-toggle__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      </span>
+      <span class="chat-toggle__label">Ask me anything</span>
+    </button>
+
+  </div>
+
+
+  <!-- CHAT WIDGET SCRIPT -->
+  <script>
+  (function () {
+    var toggle    = document.getElementById('chat-toggle');
+    var panel     = document.getElementById('chat-panel');
+    var closeBtn  = document.getElementById('chat-close');
+    var messages  = document.getElementById('chat-messages');
+    var input     = document.getElementById('chat-input');
+    var sendBtn   = document.getElementById('chat-send');
+    var typing    = document.getElementById('chat-typing');
+
+    var history   = [];   // [{role, content}]
+    var isOpen    = false;
+    var isBusy    = false;
+
+    /* ── open / close ──────────────────────────────── */
+    function openChat() {
+      isOpen = true;
+      panel.hidden = false;
+      toggle.setAttribute('aria-expanded', 'true');
+      toggle.querySelector('.chat-toggle__label').textContent = 'Close';
+      input.focus();
+      scrollDown();
+    }
+
+    function closeChat() {
+      isOpen = false;
+      panel.hidden = true;
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.querySelector('.chat-toggle__label').textContent = 'Ask me anything';
+    }
+
+    toggle.addEventListener('click', function () {
+      if (isOpen) { closeChat(); } else { openChat(); }
+    });
+
+    closeBtn.addEventListener('click', closeChat);
+
+    /* ── enable send when input has text ───────────── */
+    input.addEventListener('input', function () {
+      sendBtn.disabled = input.value.trim().length === 0 || isBusy;
+    });
+
+    /* ── send on Enter ─────────────────────────────── */
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' && !e.shiftKey && input.value.trim() && !isBusy) {
+        e.preventDefault();
+        send();
+      }
+    });
+
+    sendBtn.addEventListener('click', function () {
+      if (!isBusy) send();
+    });
+
+    /* ── add a message bubble ──────────────────────── */
+    function addBubble(text, role) {
+      var div = document.createElement('div');
+      div.className = 'chat-msg chat-msg--' + role;
+      var p = document.createElement('p');
+      p.textContent = text;
+      div.appendChild(p);
+      messages.appendChild(div);
+      scrollDown();
+    }
+
+    function scrollDown() {
+      messages.scrollTop = messages.scrollHeight;
+    }
+
+    /* ── main send function ────────────────────────── */
+    function send() {
+      var text = input.value.trim();
+      if (!text || isBusy) return;
+
+      isBusy = true;
+
+      /* Add user bubble */
+      addBubble(text, 'user');
+      history.push({ role: 'user', content: text });
+
+      /* Clear input and lock UI */
+      input.value = '';
+      sendBtn.disabled = true;
+      input.disabled = true;
+
+      /* Show typing indicator */
+      typing.hidden = false;
+      scrollDown();
+
+      /* POST to /api/chat */
+      fetch('/api/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ messages: history })
+      })
+        .then(function (res) {
+          if (!res.ok) throw new Error('status ' + res.status);
+          return res.json();
+        })
+        .then(function (data) {
+          var reply = data.reply || "I'd suggest reaching out directly — you can use the contact form on this page.";
+          history.push({ role: 'assistant', content: reply });
+          typing.hidden = true;
+          addBubble(reply, 'bot');
+        })
+        .catch(function () {
+          typing.hidden = true;
+          addBubble("Something went wrong on my end. Please use the contact form or book a call directly.", 'bot');
+        })
+        .finally(function () {
+          isBusy = false;
+          input.disabled = false;
+          input.focus();
+          sendBtn.disabled = input.value.trim().length === 0;
+        });
+    }
+
+  }());
+  </script>
+
+</body>
+</html>
